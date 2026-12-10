@@ -5,7 +5,12 @@ Willkommen im Repository **Praxisprojekt2026**
 Dieses Repository bildet die technische und organisatorische Grundlage des Praxisprojekts *„Analyse und Visualisierung automatisierter Interaktionen“*.
 Es dient der Dokumentation, Planung und Entwicklung eines prototypischen Analyse- und Visualisierungssystems für automatisierte Kommentarinteraktionen auf Social-Media-Plattformen.
 
-Weitere Details zur Projektplanung, zum Zeitplan sowie zur organisatorischen Struktur finden sich im Miro-Board: https://miro.com/app/board/uXjVHf4O0n4=/?share_link_id=923916360003
+---
+
+Die Weiterentwicklung des Projekts erfolgt im Rahmen einer Bachelorarbeit
+in einem eigenständigen Repository:
+
+[BachelorarbeitWiSe2627](https://github.com/laurel1998/BachelorarbeitWiSe2627)
 
 ---
 
